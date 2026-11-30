@@ -22,13 +22,13 @@ items:
     video: ""
     poster: /uploads/plankton/in-the-beaker.jpg
   - title: "*O. dioica* tail beating"
-    video: ""
-    poster: /uploads/plankton/beating.jpg
+    video: /uploads/plankton/beating.mp4
+    poster: /uploads/plankton/beating-poster.jpg
   - title: Various plankton
-    video: ""
+    video: /uploads/plankton/various-plankton.mp4
     poster: /uploads/plankton/various-plankton.jpg
   - title: Male *O. dioica* locomotion
-    video: ""
+    video: /uploads/plankton/male-locomotion.mp4
     poster: /uploads/plankton/male-locomotion.jpg
   - title: "*O. dioica* heart beating"
     video: ""
