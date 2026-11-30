@@ -16,21 +16,21 @@ featured:
     start: 444
 items:
   - title: 放精する *O. dioica* の雄
-    video: ""
+    video: /uploads/plankton/male-spawning.mp4
     poster: /uploads/plankton/male-spawning.jpg
   - title: ビーカーの中の *O. dioica*
-    video: ""
+    video: /uploads/plankton/in-the-beaker.mp4
     poster: /uploads/plankton/in-the-beaker.jpg
   - title: "*O. dioica* の尾の拍動"
-    video: ""
-    poster: /uploads/plankton/beating.jpg
+    video: /uploads/plankton/beating.mp4
+    poster: /uploads/plankton/beating-poster.jpg
   - title: さまざまなプランクトン
-    video: ""
+    video: /uploads/plankton/various-plankton.mp4
     poster: /uploads/plankton/various-plankton.jpg
   - title: 泳ぐ *O. dioica* の雄
-    video: ""
+    video: /uploads/plankton/male-locomotion.mp4
     poster: /uploads/plankton/male-locomotion.jpg
   - title: "*O. dioica* の心臓の拍動"
-    video: ""
+    video: /uploads/plankton/heart-beating.mp4
     poster: /uploads/plankton/heart-beating.jpg
 ---

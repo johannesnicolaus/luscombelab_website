@@ -31,10 +31,10 @@
         {{ else if .video }}
           {{ $poster := "" }}
           {{ with .poster }}{{ with resources.Get (strings.TrimPrefix "/" .) }}{{ $poster = (.Resize "960x webp q80").RelPermalink }}{{ end }}{{ end }}
-          {{ $v := "" }}
-          {{ if strings.HasPrefix .video "http" }}{{ $v = .video }}{{ else }}{{ with resources.Get (strings.TrimPrefix "/" .video) }}{{ $v = .RelPermalink }}{{ end }}{{ end }}
+          {{ $v := .video }}
+          {{ if not (strings.HasPrefix .video "http") }}{{ with resources.Get (strings.TrimPrefix "/" .video) }}{{ $v = .RelPermalink }}{{ end }}{{ end }}
           <video controls playsinline muted loop preload="none"{{ with $poster }} poster="{{ . }}"{{ end }} aria-label="{{ $title }}">
-            <source src="{{ $v }}">
+            <source src="{{ $v }}" type="video/mp4">
           </video>
         {{ else }}
           {{ partial "img.html" (dict "src" (.image | default .poster) "alt" $title "ratio" "16:9" "widths" (slice 480 720 960) "sizes" "(min-width: 1000px) 340px, (min-width: 600px) 45vw, 100vw" "link" true "group" "plankton" "caption" $title) }}
