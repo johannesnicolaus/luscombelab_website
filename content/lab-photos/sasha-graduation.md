@@ -1,6 +1,6 @@
 ---
 title: "Sasha’s graduation"
-weight: 7
+weight: 8
 date: 2023-05-19
 photos:
   - image: /uploads/photos/sasha-graduation/01.jpg
