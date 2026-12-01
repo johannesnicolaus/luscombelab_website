@@ -1,6 +1,7 @@
 ---
 title: "石川漁港での定期サンプリング"
-weight: 5
+weight: 3
+date: 2025-11-11
 photos:
   - image: /uploads/photos/ishikawa-harbor-sampling/01.jpg
     caption: "石川漁港の岸壁でプランクトンネットを曳くラボメンバー"

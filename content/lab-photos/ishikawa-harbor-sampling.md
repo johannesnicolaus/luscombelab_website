@@ -1,6 +1,7 @@
 ---
 title: "Regular sampling at Ishikawa Harbor"
-weight: 5
+weight: 3
+date: 2025-11-11
 photos:
   - image: /uploads/photos/ishikawa-harbor-sampling/01.jpg
     caption: "Two lab members towing plankton nets along the pier at Ishikawa Harbor"

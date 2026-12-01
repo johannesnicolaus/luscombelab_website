@@ -1,6 +1,6 @@
 ---
 title: "アイスクリームパーティー"
-weight: 3
+weight: 4
 date: 2025-10-06
 photos:
   - image: /uploads/photos/ice-cream-party/01.jpg
