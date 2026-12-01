@@ -10,4 +10,8 @@ photos:
     caption: "Hauling in a plankton net next to the moored fishing boats"
   - image: /uploads/photos/ishikawa-harbor-sampling/04.jpg
     caption: "Lifting a plankton net out of the water"
+  - image: /uploads/photos/ishikawa-harbor-sampling/05.jpg
+    caption: "The sampling team at the harbor, holding up a jar of freshly collected plankton"
+  - image: /uploads/photos/ishikawa-harbor-sampling/06.jpg
+    caption: "Transferring the plankton catch into sample bottles"
 ---
