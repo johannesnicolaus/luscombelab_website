@@ -9,6 +9,8 @@ Website of the Genomics and Regulatory Systems Unit (Luscombe Lab), OIST.
 
 See **[docs/SETUP.md](docs/SETUP.md)** for deployment, CMS login and day-to-day editing.
 
+**Lab members:** to update the website by asking Claude (no coding needed), follow **[docs/EDITING_WITH_CLAUDE.md](docs/EDITING_WITH_CLAUDE.md)**. Claude's own working rules for this repository are in [CLAUDE.md](CLAUDE.md).
+
 ## Quick start
 
 ```bash
