@@ -37,6 +37,14 @@ research_topics:
       environments? By performing stress experiments (change in temperature, pH, salinity), and employing genomic and
       epigenomic sequencing techniques, we aim to elucidate the gene regulation mechanisms that enable them to thrive
       in different water conditions.
+  - title: "OIKOPOP: climate-resilient genomes of *Oikopleura dioica*"
+    text: >-
+      The discarded mucous houses of *Oikopleura dioica* can carry up to 80 % of particulate carbon to the ocean floor,
+      but can this fragile plankton adapt fast enough to a changing ocean? In OIKOPOP, a Japan–France–Spain collaboration
+      funded by EIG CONCERT-Japan, we combine field sampling, long-read and environmental DNA sequencing, and functional
+      genomics to uncover the genomic mechanisms behind its plasticity and rapid adaptation to climate change.
+    reference: "OIKOPOP project page (EIG CONCERT-Japan): Tiny tunicate, big carbon impact"
+    reference_url: https://concert-japan.eu/research/tiny-tunicate-big-carbon-impact-climate-resilient-genomes-of-oikopleura-dioica/
   - title: Functional genomics of *Oikopleura dioica*
     text: >-
       It is unknown how geographically different populations with identical morphology but strikingly distinct genomes

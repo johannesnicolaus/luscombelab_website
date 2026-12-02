@@ -37,6 +37,11 @@ research_topics:
       どのように適応しているのでしょうか。私たちは、水温・pH・塩分を変化させるストレス実験を行い、
       ゲノムおよびエピゲノムのシーケンシング技術を用いることで、さまざまな水環境での生存を可能にする
       遺伝子制御の仕組みを明らかにすることを目指しています。
+  - title: "OIKOPOP：気候変動に強い *Oikopleura dioica* のゲノム"
+    text: >-
+      オタマボヤ（*Oikopleura dioica*）が脱ぎ捨てる「ハウス」は、粒子状炭素の最大80%を海底へ運びますが、このはかないプランクトンは変わりゆく海に十分な速さで適応できるのでしょうか。EIG CONCERT-Japan の支援による日本・フランス・スペインの共同研究 OIKOPOP では、生態サンプリング、長鎖DNAシーケンシングと環境DNA解析、機能ゲノミクスを組み合わせ、気候変動への可塑性と迅速な適応を支えるゲノムの仕組みを解明します。
+    reference: "OIKOPOP プロジェクトページ（EIG CONCERT-Japan）"
+    reference_url: https://concert-japan.eu/research/tiny-tunicate-big-carbon-impact-climate-resilient-genomes-of-oikopleura-dioica/
   - title: "*Oikopleura dioica* の機能ゲノミクス"
     text: >-
       形態は同一でありながらゲノムが著しく異なる地理的集団が、どのように遺伝子発現を維持しているのかは
