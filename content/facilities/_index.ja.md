@@ -17,7 +17,7 @@ items:
   - title: マイクロインジェクション装置
     image: /uploads/facilities/microinjection.jpg
     text: >-
-      マイクロマニピュレーターを備えた倒立顕微鏡で、卵や胚へのインジェクションを行い、遺伝子ノックダウンやゲノム編集の実験に用いています。
+      遺伝子ノックダウン実験に用いています。
   - title: Labcyte Echo 525・555 音響式分注装置
     image: /uploads/facilities/echo-liquid-handler.jpg
     text: >-

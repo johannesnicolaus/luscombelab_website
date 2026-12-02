@@ -18,8 +18,7 @@ items:
   - title: Microinjection setup
     image: /uploads/facilities/microinjection.jpg
     text: >-
-      An inverted microscope with micromanipulators for injecting eggs and embryos, used for gene knockdown and
-      genome-editing experiments.
+      Used for gene knockdown experiments.
   - title: Labcyte Echo 525 and 555 acoustic liquid handlers
     image: /uploads/facilities/echo-liquid-handler.jpg
     text: >-
