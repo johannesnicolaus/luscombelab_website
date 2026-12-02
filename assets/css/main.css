@@ -209,6 +209,7 @@ p { margin: 0 0 1em; }
 .photo-grid img, .media-card img, .media-card video { width: 100%; border-radius: 10px; background: #dde5ea; }
 .photo-grid figcaption, .media-card figcaption, .video-card figcaption { font-size: .88rem; color: var(--ink-soft); margin-top: 6px; }
 .media-card video { aspect-ratio: 16 / 9; object-fit: cover; }
+.photo-grid video { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; background: #dde5ea; }
 .lightbox-link { display: block; border-radius: 10px; overflow: hidden; }
 .lightbox-link img { transition: transform .35s ease; }
 .lightbox-link:hover img { transform: scale(1.03); }
