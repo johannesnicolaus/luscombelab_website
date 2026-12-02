@@ -72,6 +72,10 @@ disableKinds = ["taxonomy", "term"]
     pageRef = "/plankton-gallery"
     weight = 50
   [[languages.en.menus.main]]
+    name = "Facilities"
+    pageRef = "/facilities"
+    weight = 55
+  [[languages.en.menus.main]]
     name = "Resources"
     pageRef = "/resources"
     weight = 60
@@ -104,6 +108,10 @@ disableKinds = ["taxonomy", "term"]
     name = "プランクトンギャラリー"
     pageRef = "/plankton-gallery"
     weight = 50
+  [[languages.ja.menus.main]]
+    name = "設備"
+    pageRef = "/facilities"
+    weight = 55
   [[languages.ja.menus.main]]
     name = "リソース"
     pageRef = "/resources"

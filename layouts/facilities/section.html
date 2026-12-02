@@ -1,0 +1,20 @@
+{{ define "main" }}
+{{ partial "page-head.html" . }}
+<section class="section">
+  <div class="wrap">
+    <div class="facility-grid">
+      {{ range .Params.items }}
+      {{ $title := .title | markdownify | plainify }}
+      <article class="card facility">
+        {{ with .image }}{{ partial "img.html" (dict "src" . "alt" $title "ratio" "4:3" "anchor" "Center" "widths" (slice 480 720 960) "sizes" "(min-width: 1000px) 340px, (min-width: 600px) 45vw, 100vw" "link" true "group" "facilities" "caption" $title) }}{{ end }}
+        <div class="facility-body">
+          <h3>{{ .title | markdownify }}</h3>
+          {{ with .text }}<p>{{ . | markdownify }}</p>{{ end }}
+        </div>
+      </article>
+      {{ end }}
+    </div>
+    {{ with .Content }}<div class="prose narrow">{{ . }}</div>{{ end }}
+  </div>
+</section>
+{{ end }}
