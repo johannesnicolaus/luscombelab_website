@@ -52,10 +52,6 @@ disableKinds = ["taxonomy", "term"]
       oistUrl = "https://www.oist.jp/ja/research/research-units/grsu"
 
   [[languages.en.menus.main]]
-    name = "Home"
-    pageRef = "/"
-    weight = 10
-  [[languages.en.menus.main]]
     name = "People"
     pageRef = "/people"
     weight = 20
@@ -64,11 +60,11 @@ disableKinds = ["taxonomy", "term"]
     pageRef = "/publications"
     weight = 30
   [[languages.en.menus.main]]
-    name = "Lab Photos"
+    name = "Gallery"
     pageRef = "/lab-photos"
     weight = 40
   [[languages.en.menus.main]]
-    name = "Plankton Gallery"
+    name = "Planktons"
     pageRef = "/plankton-gallery"
     weight = 50
   [[languages.en.menus.main]]
@@ -89,10 +85,6 @@ disableKinds = ["taxonomy", "term"]
     weight = 80
 
   [[languages.ja.menus.main]]
-    name = "ホーム"
-    pageRef = "/"
-    weight = 10
-  [[languages.ja.menus.main]]
     name = "メンバー"
     pageRef = "/people"
     weight = 20
@@ -101,11 +93,11 @@ disableKinds = ["taxonomy", "term"]
     pageRef = "/publications"
     weight = 30
   [[languages.ja.menus.main]]
-    name = "ラボ写真"
+    name = "ギャラリー"
     pageRef = "/lab-photos"
     weight = 40
   [[languages.ja.menus.main]]
-    name = "プランクトンギャラリー"
+    name = "プランクトン"
     pageRef = "/plankton-gallery"
     weight = 50
   [[languages.ja.menus.main]]
