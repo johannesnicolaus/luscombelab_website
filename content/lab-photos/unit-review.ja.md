@@ -1,6 +1,6 @@
 ---
 title: "ユニットレビュー"
-weight: 6
+weight: 7
 date: 2025-06-12
 photos:
   - image: /uploads/photos/unit-review/01.jpg

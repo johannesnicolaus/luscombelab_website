@@ -1,6 +1,6 @@
 ---
 title: "タキさんとアニカさんの送別会"
-weight: 2
+weight: 3
 date: 2026-04-10
 photos:
   - image: /uploads/photos/taki-anika-farewell/01.jpg

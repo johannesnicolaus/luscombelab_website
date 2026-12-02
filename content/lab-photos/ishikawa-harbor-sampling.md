@@ -1,6 +1,6 @@
 ---
 title: "Regular sampling at Ishikawa Harbor"
-weight: 3
+weight: 4
 date: 2025-11-11
 photos:
   - image: /uploads/photos/ishikawa-harbor-sampling/01.jpg

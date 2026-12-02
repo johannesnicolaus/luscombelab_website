@@ -1,6 +1,6 @@
 ---
 title: "Farewell party for Taki and Anika"
-weight: 2
+weight: 3
 date: 2026-04-10
 photos:
   - image: /uploads/photos/taki-anika-farewell/01.jpg

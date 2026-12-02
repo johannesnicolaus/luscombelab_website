@@ -1,6 +1,6 @@
 ---
 title: "Amami sampling trip"
-weight: 8
+weight: 9
 date: 2023-07-23
 photos:
   - image: /uploads/photos/amami-sampling-trip/01.jpg

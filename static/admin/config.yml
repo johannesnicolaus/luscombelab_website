@@ -111,7 +111,8 @@ collections:
         widget: list
         add_to_top: false
         fields:
-          - { name: image, label: Image, widget: image, i18n: duplicate }
+          - { name: image, label: Image, widget: image, hint: "For a video, this is its thumbnail.", i18n: duplicate }
+          - { name: video, label: Video file (MP4), widget: file, required: false, hint: "Optional. Keep clips short (under ~20 MB).", i18n: duplicate }
           - { name: caption, label: Description, widget: string, required: false, hint: "Not shown under the photo; used for screen readers and in the enlarged view.", i18n: true }
 
   # ---------------------------------------------------------------- Publications

@@ -1,6 +1,6 @@
 ---
 title: "サーシャの修了式"
-weight: 9
+weight: 10
 date: 2023-05-19
 photos:
   - image: /uploads/photos/sasha-graduation/01.jpg
