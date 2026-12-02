@@ -25,9 +25,9 @@ items:
     text: >-
       These instruments move nanolitre droplets with sound waves, without any tips or contact, letting us miniaturise
       sequencing library preparation and screen many samples at low cost.
-  - title: Nanopore sequencer
+  - title: Oxford Nanopore MinION sequencer
     image: /uploads/facilities/nanopore-sequencer.jpg
     text: >-
-      Our trusty portable nanopore sequencer produces the long reads behind our *Oikopleura* genome assemblies and
+      Our trusty MinION, a portable nanopore sequencer, produces the long reads behind our *Oikopleura* genome assemblies and
       population genomics.
 ---

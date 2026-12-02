@@ -22,8 +22,8 @@ items:
     image: /uploads/facilities/echo-liquid-handler.jpg
     text: >-
       音波を使ってナノリットル単位の液滴をチップを使わず非接触で移送できる装置で、シーケンスライブラリー調製の微量化や、多数のサンプルの低コストな処理を可能にします。
-  - title: ナノポアシーケンサー
+  - title: Oxford Nanopore MinION シーケンサー
     image: /uploads/facilities/nanopore-sequencer.jpg
     text: >-
-      頼れる携帯型ナノポアシーケンサーで、*Oikopleura* のゲノムアセンブリや集団ゲノミクスに用いるロングリードを取得しています。
+      頼れる携帯型ナノポアシーケンサー MinION で、*Oikopleura* のゲノムアセンブリや集団ゲノミクスに用いるロングリードを取得しています。
 ---
