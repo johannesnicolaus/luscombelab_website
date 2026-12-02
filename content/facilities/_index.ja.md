@@ -26,4 +26,12 @@ items:
     image: /uploads/facilities/nanopore-sequencer.jpg
     text: >-
       頼れる携帯型ナノポアシーケンサー MinION で、*Oikopleura* のゲノムアセンブリや集団ゲノミクスに用いるロングリードを取得しています。
+  - title: カプチーノマシン
+    image: /uploads/facilities/coffee-machine.jpg
+    text: >-
+      ある意味で最も重要な装置。実験やデータ解析の長い一日を、淹れたてのコーヒーとカプチーノが支えています。
+  - title: スナックバー
+    image: /uploads/facilities/snack-bar.jpg
+    text: >-
+      コーヒーだけでは足りないときのための、セルフサービスのお菓子コーナーです。
 ---

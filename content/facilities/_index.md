@@ -29,4 +29,12 @@ items:
     text: >-
       Our trusty MinION, a portable nanopore sequencer, produces the long reads behind our *Oikopleura* genome assemblies and
       population genomics.
+  - title: Cappuccino machine
+    image: /uploads/facilities/coffee-machine.jpg
+    text: >-
+      Arguably our most important instrument: fresh coffee and cappuccinos to fuel long days at the bench and the computer.
+  - title: Snack bar
+    image: /uploads/facilities/snack-bar.jpg
+    text: >-
+      A self-service corner of Japanese snacks, for when the coffee alone isn't enough.
 ---
