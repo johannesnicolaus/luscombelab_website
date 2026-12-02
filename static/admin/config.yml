@@ -316,6 +316,24 @@ collections:
               - { name: poster, label: Video thumbnail, widget: image, required: false, i18n: duplicate }
               - { name: image, label: Image (instead of a video), widget: image, required: false, i18n: duplicate }
 
+      - name: facilities
+        label: Facilities
+        file: content/facilities/_index.md
+        media_folder: /assets/uploads/facilities
+        public_folder: /uploads/facilities
+        fields:
+          - { name: title, label: Title, widget: string, i18n: true }
+          - { name: intro, label: Introduction, widget: text, required: false, i18n: true }
+          - name: items
+            i18n: true
+            label: Facilities
+            widget: list
+            summary: "{{title}}"
+            fields:
+              - { name: title, label: Name, widget: string, i18n: true }
+              - { name: image, label: Photo, widget: image, required: false, i18n: duplicate }
+              - { name: text, label: Description, widget: text, required: false, i18n: true }
+
       - name: resources
         label: Resources
         file: content/resources/_index.md

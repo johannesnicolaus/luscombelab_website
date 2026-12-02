@@ -235,6 +235,12 @@ p { margin: 0 0 1em; }
 
 /* Resources, positions */
 .resource-group { margin-bottom: 36px; }
+.facility-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 18px; }
+.facility { overflow: hidden; display: flex; flex-direction: column; }
+.facility img { width: 100%; display: block; background: #dde5ea; }
+.facility-body { padding: 16px 18px 18px; }
+.facility-body h3 { margin: 0 0 6px; }
+.facility-body p { margin: 0; color: var(--ink-soft); }
 .resource-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 18px; }
 .resource, .position, .apply { padding: 22px; display: flex; flex-direction: column; }
 a.resource { text-decoration: none; color: inherit; transition: transform .15s, box-shadow .15s, border-color .15s; }
