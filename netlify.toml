@@ -1,6 +1,10 @@
 [build]
   publish = "public"
   command = "hugo --gc --minify"
+  # Skip the build when a commit only changes documentation (CLAUDE.md, README.md, docs/).
+  # Exit 0 = skip, anything else = build. If there is no previous build to compare with
+  # (CACHED_COMMIT_REF == COMMIT_REF, e.g. no build cache) or git fails, it builds.
+  ignore = '''[ "$CACHED_COMMIT_REF" != "$COMMIT_REF" ] && git diff --quiet "$CACHED_COMMIT_REF" "$COMMIT_REF" -- . ':(exclude)CLAUDE.md' ':(exclude)README.md' ':(exclude)docs' '''
 
 [build.environment]
   HUGO_VERSION = "0.169.0"
