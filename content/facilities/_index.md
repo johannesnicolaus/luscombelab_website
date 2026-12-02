@@ -3,6 +3,7 @@ title: Facilities
 intro: From plankton nets to sequencers, here is where our *Oikopleura* research happens.
 items:
   - title: "*Oikopleura* culturing facility"
+    image: /uploads/facilities/culturing-facility.jpg
     text: >-
       Our dedicated culture room keeps *Oikopleura dioica* populations in continuous culture in temperature-controlled
       seawater, giving us a steady supply of animals for experiments throughout the year.
