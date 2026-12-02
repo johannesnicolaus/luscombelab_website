@@ -9,4 +9,7 @@ photos:
     caption: ""
   - image: /uploads/photos/sasha-graduation/03.jpg
     caption: "学位授与式の後、サーシャさんを囲むラボメンバー"
+  - image: /uploads/photos/sasha-graduation/04-poster.jpg
+    video: /uploads/photos/sasha-graduation/04.mp4
+    caption: "学位授与式でサーシャさんが紹介される様子と、お祝いのビデオメッセージ"
 ---

@@ -9,4 +9,7 @@ photos:
     caption: ""
   - image: /uploads/photos/sasha-graduation/03.jpg
     caption: "Lab members with Sasha after the graduation ceremony"
+  - image: /uploads/photos/sasha-graduation/04-poster.jpg
+    video: /uploads/photos/sasha-graduation/04.mp4
+    caption: "Sasha being presented at the graduation ceremony, followed by a congratulations video message"
 ---
