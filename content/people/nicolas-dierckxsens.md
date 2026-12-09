@@ -5,6 +5,7 @@ photo: /uploads/people/nicolas-dierckxsens.jpg
 group: "Scientists"
 weight: 5
 former: true
+former_note: "Postdoctoral Researcher, KU Leuven, Belgium"
 links:
   scholar: https://scholar.google.be/citations?user=9kZAUocAAAAJ
 ---

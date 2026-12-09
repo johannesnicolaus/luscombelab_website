@@ -61,7 +61,7 @@
       <li><strong>{{ .Title }}</strong>{{ with .Params.role }}, {{ . }}{{ end }}{{ with .Params.former_note }} <span class="muted">({{ . }})</span>{{ end }}</li>
       {{ end }}
       {{ range .Params.alumni }}
-      <li><strong>{{ .name }}</strong>{{ with .role }}, {{ . }}{{ end }}{{ with .note }} <span class="muted">({{ . }})</span>{{ end }}</li>
+      <li><strong>{{ if .url }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}</strong>{{ with .role }}, {{ . }}{{ end }}{{ with .note }} <span class="muted">({{ . }})</span>{{ end }}</li>
       {{ end }}
     </ul>
   </div>

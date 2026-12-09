@@ -3,7 +3,7 @@ title: "Bruna Fernanda Fistarol"
 role: "ローテーション学生"
 photo: /uploads/people/bruna-fernanda-fistarol.jpg
 group: "Students"
-former_note: "現在 OIST 博士課程学生（以前はインターンとしても在籍）"
+former_note: "OIST 博士課程学生（以前はインターンとしても在籍）"
 weight: 30
 former: true
 links:

@@ -5,7 +5,7 @@ photo: /uploads/people/liudmila-poliushkevich.jpg
 group: "Students"
 weight: 10
 former: true
-former_note: "現在 OIST 博士課程学生"
+former_note: "OIST 博士課程学生"
 links:
   scholar: https://scholar.google.com/citations?user=MpAa2YMAAAAJ
 ---

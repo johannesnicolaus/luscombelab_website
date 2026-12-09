@@ -18,16 +18,20 @@ collaborators:
 alumni:
   - name: Emily Ito
     role: Rotation Student
-    note: now PhD student at OIST
+    note: PhD Student, OIST
   - name: Takahiro Fujita
     role: Visiting Researcher
     note: Suntory Global Innovation Center Limited
   - name: Constantino Andrés-Molina
     role: Visiting Researcher
     note: Cañestro lab, University of Barcelona, Spain
+  - name: Daniel Chourrout
+    role: Long-term Visitor
+    note: Former Director, Michael Sars Centre, Norway
+    url: https://uib.no/en/persons/Daniel.Marc.Chourrout
   - name: Yehor Tertyshnyk
     role: Intern
-    note: now at University of Vienna, Austria
+    note: University of Vienna, Austria
   - name: Raymond Fedrick
     role: Intern
     note: ''
@@ -42,10 +46,10 @@ alumni:
     note: Nakayama Unit, OIST
   - name: Arina Mazurova
     role: Rotation Student
-    note: ''
+    note: Kondrashov Unit, OIST
   - name: Sara Ikeda
     role: Rotation Student
-    note: ''
+    note: Kiyomitsu Unit, OIST
   - name: Michael Mansfield
     role: Research Scientist
     note: ''
@@ -78,16 +82,17 @@ alumni:
     note: University of Barcelona, Spain
   - name: Maria Sara Del Rio-Pisula
     role: Intern
-    note: ''
+    note: Stanford University, USA
   - name: Huyên Pham
     role: Intern
     note: ''
   - name: Elizaveta Miticheva
     role: Intern
-    note: now at Weizmann Institute of Science, Israel
+    note: Weizmann Institute of Science, Israel
   - name: Aleksandra Bliznina
     role: PhD Student
-    note: now at Wellcome Sanger Institute, UK
+    note: Wellcome Sanger Institute, UK
+    url: https://www.sanger.ac.uk/person/bliznina-aleksandra/
   - name: Amy Yong
     role: Rotation Student
     note: Terenzio Unit, OIST
@@ -108,29 +113,25 @@ alumni:
     note: ''
   - name: Charlotte West
     role: Intern
-    note: now at EMBL-EBI, Cambridge, UK
+    note: EMBL-EBI, Cambridge, UK
   - name: Julien Pichon
     role: Intern
     note: University of Paris, France
   - name: Jai Denton
     role: Research Scientist
-    note: now at CropLife Australia
+    note: CropLife Australia
   - name: Ritsuko Suyama
     role: Research Scientist
-    note: now at Osaka University, Japan
+    note: Osaka University, Japan
   - name: Anna Poetsch
     role: Research Scientist
-    note: now at TU Dresden, Germany
+    note: TU Dresden, Germany
   - name: Garth Ilsley
     role: Staff Scientist
-    note: now at EMBL-EBI, Cambridge, UK
+    note: EMBL-EBI, Cambridge, UK
 alumni_before_oist:
 - title: Long-term visitors
   members:
-  - name: Daniel Chourrout
-    years: 2023–2024
-    position: Former Director, Michael Sars Centre, Norway
-    url: https://uib.no/en/persons/Daniel.Marc.Chourrout
   - name: Sydney Brenner
     years: 2009–2012
     position: 2002 Nobel Prize Laureate

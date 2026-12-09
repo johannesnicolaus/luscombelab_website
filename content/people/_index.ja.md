@@ -18,16 +18,20 @@ collaborators:
 alumni:
   - name: Emily Ito
     role: "ローテーション学生"
-    note: "現在 OIST 博士課程学生"
+    note: "OIST 博士課程学生"
   - name: Takahiro Fujita
     role: "客員研究員"
     note: "サントリーグローバルイノベーションセンター株式会社"
   - name: Constantino Andrés-Molina
     role: "客員研究員"
     note: "バルセロナ大学 Cañestro 研究室（スペイン）"
+  - name: Daniel Chourrout
+    role: "長期滞在研究者"
+    note: "元所長、Michael Sars Centre（ノルウェー）"
+    url: https://uib.no/en/persons/Daniel.Marc.Chourrout
   - name: Yehor Tertyshnyk
     role: "インターン"
-    note: "現所属：ウィーン大学（オーストリア）"
+    note: "ウィーン大学（オーストリア）"
   - name: Raymond Fedrick
     role: "インターン"
     note: ''
@@ -42,10 +46,10 @@ alumni:
     note: "OIST Nakayama ユニット"
   - name: Arina Mazurova
     role: "ローテーション学生"
-    note: ''
+    note: "OIST Kondrashov ユニット"
   - name: Sara Ikeda
     role: "ローテーション学生"
-    note: ''
+    note: "OIST Kiyomitsu ユニット"
   - name: Michael Mansfield
     role: "研究員"
     note: ''
@@ -78,16 +82,17 @@ alumni:
     note: "バルセロナ大学（スペイン）"
   - name: Maria Sara Del Rio-Pisula
     role: "インターン"
-    note: ''
+    note: "スタンフォード大学（アメリカ）"
   - name: Huyên Pham
     role: "インターン"
     note: ''
   - name: Elizaveta Miticheva
     role: "インターン"
-    note: "現所属：ワイツマン科学研究所（イスラエル）"
+    note: "ワイツマン科学研究所（イスラエル）"
   - name: Aleksandra Bliznina
     role: "博士課程学生"
-    note: "現所属：ウェルカム・サンガー研究所（イギリス）"
+    note: "ウェルカム・サンガー研究所（イギリス）"
+    url: https://www.sanger.ac.uk/person/bliznina-aleksandra/
   - name: Amy Yong
     role: "ローテーション学生"
     note: "OIST Terenzio ユニット"
@@ -108,29 +113,25 @@ alumni:
     note: ''
   - name: Charlotte West
     role: "インターン"
-    note: "現所属：EMBL-EBI（イギリス・ケンブリッジ）"
+    note: "EMBL-EBI（イギリス・ケンブリッジ）"
   - name: Julien Pichon
     role: "インターン"
     note: "パリ大学（フランス）"
   - name: Jai Denton
     role: "研究員"
-    note: "現所属：CropLife Australia"
+    note: "CropLife Australia"
   - name: Ritsuko Suyama
     role: "研究員"
-    note: "現所属：大阪大学"
+    note: "大阪大学"
   - name: Anna Poetsch
     role: "研究員"
-    note: "現所属：ドレスデン工科大学（ドイツ）"
+    note: "ドレスデン工科大学（ドイツ）"
   - name: Garth Ilsley
     role: "スタッフサイエンティスト"
-    note: "現所属：EMBL-EBI（イギリス・ケンブリッジ）"
+    note: "EMBL-EBI（イギリス・ケンブリッジ）"
 alumni_before_oist:
 - title: 長期滞在研究者
   members:
-  - name: Daniel Chourrout
-    years: 2023–2024
-    position: 元所長、Michael Sars Centre（ノルウェー）
-    url: https://uib.no/en/persons/Daniel.Marc.Chourrout
   - name: Sydney Brenner
     years: 2009–2012
     position: 2002年ノーベル生理学・医学賞受賞者

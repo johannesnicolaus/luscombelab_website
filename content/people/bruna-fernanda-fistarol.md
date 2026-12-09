@@ -3,7 +3,7 @@ title: "Bruna Fernanda Fistarol"
 role: "Rotation Student"
 photo: /uploads/people/bruna-fernanda-fistarol.jpg
 group: "Students"
-former_note: "now PhD student at OIST; previously also an intern"
+former_note: "PhD Student, OIST; previously also an intern"
 weight: 30
 former: true
 links:

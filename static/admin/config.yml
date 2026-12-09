@@ -271,7 +271,8 @@ collections:
             fields:
               - { name: name, label: Name, widget: string, i18n: duplicate }
               - { name: role, label: Role, widget: string, required: false, i18n: true }
-              - { name: note, label: Note, widget: string, required: false, hint: "e.g. 'now at Wellcome Sanger Institute, UK'", i18n: true }
+              - { name: note, label: Note, widget: string, required: false, hint: "Current position, e.g. 'Wellcome Sanger Institute, UK'", i18n: true }
+              - { name: url, label: Link, widget: string, required: false, i18n: duplicate }
           - name: alumni_before_oist
             i18n: true
             label: Lab alumni before OIST
