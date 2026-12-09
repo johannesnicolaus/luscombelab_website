@@ -67,4 +67,20 @@
   </div>
 </section>
 {{ end }}
+
+{{ with .Params.alumni_before_oist }}
+<section class="section" id="alumni-before-oist">
+  <div class="wrap">
+    <h2 class="section-title">{{ i18n "alumni_before_oist" }}</h2>
+    {{ range . }}
+    <h3 class="alumni-group">{{ .title }}</h3>
+    <ul class="alumni-list">
+      {{ range .members }}
+      <li><strong>{{ if .url }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}</strong>{{ with .years }} <span class="muted">({{ . }})</span>{{ end }}{{ with .position }}<br><span class="alumni-position">{{ . }}</span>{{ end }}</li>
+      {{ end }}
+    </ul>
+    {{ end }}
+  </div>
+</section>
+{{ end }}
 {{ end }}

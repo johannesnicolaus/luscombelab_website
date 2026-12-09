@@ -272,6 +272,25 @@ collections:
               - { name: name, label: Name, widget: string, i18n: duplicate }
               - { name: role, label: Role, widget: string, required: false, i18n: true }
               - { name: note, label: Note, widget: string, required: false, hint: "e.g. 'now at Wellcome Sanger Institute, UK'", i18n: true }
+          - name: alumni_before_oist
+            i18n: true
+            label: Lab alumni before OIST
+            widget: list
+            required: false
+            summary: "{{title}}"
+            hint: "Groups (e.g. Former postdocs), each with a list of people."
+            fields:
+              - { name: title, label: Group title, widget: string, i18n: true }
+              - name: members
+                i18n: true
+                label: People
+                widget: list
+                summary: "{{name}} ({{years}})"
+                fields:
+                  - { name: name, label: Name, widget: string, i18n: duplicate }
+                  - { name: years, label: Years, widget: string, required: false, hint: "e.g. 2008–2012", i18n: duplicate }
+                  - { name: position, label: Current position, widget: string, required: false, i18n: true }
+                  - { name: url, label: Link, widget: string, required: false, i18n: duplicate }
 
       - name: lab_photos_page
         label: Lab Photos page text

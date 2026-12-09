@@ -173,6 +173,11 @@ p { margin: 0 0 1em; }
 .collab-list a { font-weight: 600; }
 .alumni-list li { font-size: .94rem; padding: 6px 0; border-bottom: 1px dashed var(--line); }
 .alumni-list strong { font-weight: 600; color: var(--navy); }
+.alumni-list strong a { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.alumni-list strong a:hover { text-decoration-color: currentColor; }
+.alumni-position { font-size: .88rem; color: var(--ink-soft); }
+.alumni-group { margin: 28px 0 10px; font-size: 1.05rem; }
+.alumni-group:first-of-type { margin-top: 0; }
 
 /* Publications */
 .pub-list { list-style: none; padding: 0; margin: 0; }
