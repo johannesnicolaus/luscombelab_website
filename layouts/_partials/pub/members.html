@@ -8,6 +8,7 @@
       {{- range .Params.publication_names }}{{ $names = $names | append . }}{{ end -}}
     {{- end -}}
     {{- range .Params.alumni }}{{ with .name }}{{ $names = $names | append . }}{{ end }}{{ end -}}
+    {{- range .Params.alumni_before_oist }}{{ range .members }}{{ with .name }}{{ $names = $names | append . }}{{ end }}{{ end }}{{ end -}}
   {{- end -}}
 {{- end -}}
 {{- range $names -}}

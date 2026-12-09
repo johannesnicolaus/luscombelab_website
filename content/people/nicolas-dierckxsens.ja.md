@@ -5,6 +5,7 @@ photo: /uploads/people/nicolas-dierckxsens.jpg
 group: "Scientists"
 weight: 5
 former: true
+former_note: "ルーヴェン・カトリック大学 博士研究員（ベルギー）"
 links:
   scholar: https://scholar.google.be/citations?user=9kZAUocAAAAJ
 ---
